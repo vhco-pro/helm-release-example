@@ -30,7 +30,7 @@ jobs:
       pull-requests: read
     uses: vhco-pro/version-workflow/.github/workflows/version.yml@e144c992f527227f2b966ddb8393bdfeb44d23ce # v0.1.8
     with:
-      preview-label: ''
+      preview-label: release:preview
       release-app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
     secrets:
       release-app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
